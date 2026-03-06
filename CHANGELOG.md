@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.15.1](https://github.com/aibtcdev/skills/compare/skills-v0.15.0...skills-v0.15.1) (2026-03-06)
+
+
+### Bug Fixes
+
+* **styx:** move OP_RETURN to output index 0 for Styx protocol compliance ([#85](https://github.com/aibtcdev/skills/issues/85)) ([9f7c6a6](https://github.com/aibtcdev/skills/commit/9f7c6a634bdde0adc9b4fa80fea68b31d152745a))
+
 ## [0.15.0](https://github.com/aibtcdev/skills/compare/skills-v0.14.0...skills-v0.15.0) (2026-03-05)
 
 
